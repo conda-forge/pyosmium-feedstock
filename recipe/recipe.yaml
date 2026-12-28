@@ -12,7 +12,7 @@ source:
   sha256: 0cae6035310501bee2778b3187d8f6992315a73f41b722335f8ab67a84d94b2e
 
 build:
-  number: 0
+  number: 1
 
   python:
     entry_points:
